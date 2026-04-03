@@ -1,0 +1,10 @@
+# Ignore system and slicer temporary files
+.DS_Store
+Thumbs.db
+*.gcode
+*.tmp
+*.bak
+
+# Slicer specific files
+*.ini
+*.log
